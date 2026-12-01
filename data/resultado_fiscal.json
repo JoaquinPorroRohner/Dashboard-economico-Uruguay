@@ -7,14 +7,14 @@
   "fuente_organismo": "MEF / BCU",
   "fuente_url": "https://www.gub.uy/ministerio-economia-finanzas/datos-y-estadisticas/datos/informacion-resultados-del-sector-publico",
   "nota": "",
-  "ultima_actualizacion": "2026-11-29 19:52:01 UTC",
+  "ultima_actualizacion": "2026-12-01 00:53:17 UTC",
   "certificado_verificado": true,
   "estado_actual": {
     "estado": "Normal",
-    "z_score": 0.01,
-    "variacion_periodo_pct": -49.68,
+    "z_score": 0.15,
+    "variacion_periodo_pct": 110.67,
     "variacion_interanual_pct": null,
-    "variacion_interanual_abs": 2101.862
+    "variacion_interanual_abs": -179.3727
   },
   "historial": [
     {
@@ -1681,6 +1681,11 @@
       "fecha": "2026-09-30",
       "valor": -7359.6079,
       "fecha_incorporado": "2026-10-31 16:43:09 UTC"
+    },
+    {
+      "fecha": "2026-10-31",
+      "valor": -15504.5354,
+      "fecha_incorporado": "2026-12-01 00:53:17 UTC"
     }
   ]
 }
