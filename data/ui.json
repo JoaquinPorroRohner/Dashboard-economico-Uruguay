@@ -7,14 +7,14 @@
   "fuente_organismo": "INE",
   "fuente_url": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/UI/Unidad%20Indexada.xls",
   "nota": "",
-  "ultima_actualizacion": "2026-12-03 14:22:21 UTC",
+  "ultima_actualizacion": "2026-12-04 20:14:15 UTC",
   "certificado_verificado": true,
   "estado_actual": {
     "estado": "Normal",
-    "z_score": -0.02,
-    "variacion_periodo_pct": 0.02,
-    "variacion_interanual_pct": 0.24,
-    "variacion_interanual_abs": 0.0158
+    "z_score": -0.47,
+    "variacion_periodo_pct": 0.01,
+    "variacion_interanual_pct": 0.12,
+    "variacion_interanual_abs": 0.0078
   },
   "historial": [
     {
@@ -44786,6 +44786,161 @@
       "fecha": "2026-12-05",
       "valor": 6.7291,
       "fecha_incorporado": "2026-11-05 19:24:49 UTC"
+    },
+    {
+      "fecha": "2026-12-06",
+      "valor": 6.7298,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-07",
+      "valor": 6.7304,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-08",
+      "valor": 6.7311,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-09",
+      "valor": 6.7317,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-10",
+      "valor": 6.7324,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-11",
+      "valor": 6.733,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-12",
+      "valor": 6.7337,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-13",
+      "valor": 6.7343,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-14",
+      "valor": 6.735,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-15",
+      "valor": 6.7356,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-16",
+      "valor": 6.7363,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-17",
+      "valor": 6.7369,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-18",
+      "valor": 6.7376,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-19",
+      "valor": 6.7382,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-20",
+      "valor": 6.7389,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-21",
+      "valor": 6.7395,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-22",
+      "valor": 6.7402,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-23",
+      "valor": 6.7408,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-24",
+      "valor": 6.7415,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-25",
+      "valor": 6.7421,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-26",
+      "valor": 6.7428,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-27",
+      "valor": 6.7434,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-28",
+      "valor": 6.7441,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-29",
+      "valor": 6.7447,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-30",
+      "valor": 6.7454,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2026-12-31",
+      "valor": 6.746,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2027-01-01",
+      "valor": 6.7467,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2027-01-02",
+      "valor": 6.7473,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2027-01-03",
+      "valor": 6.748,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2027-01-04",
+      "valor": 6.7486,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
+    },
+    {
+      "fecha": "2027-01-05",
+      "valor": 6.7493,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
     }
   ]
 }

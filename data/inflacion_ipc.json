@@ -7,14 +7,14 @@
   "fuente_organismo": "INE",
   "fuente_url": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IPC/Base%20Octubre%202022=100/IPC%20general_Total%20Pais_Montevideo_Interior_base%202022.xlsx",
   "nota": "",
-  "ultima_actualizacion": "2026-12-03 14:22:21 UTC",
+  "ultima_actualizacion": "2026-12-04 20:14:15 UTC",
   "certificado_verificado": true,
   "estado_actual": {
     "estado": "Normal",
-    "z_score": -0.03,
-    "variacion_periodo_pct": 0.59,
-    "variacion_interanual_pct": 4.87,
-    "variacion_interanual_abs": 5.5686
+    "z_score": -0.52,
+    "variacion_periodo_pct": 0.3,
+    "variacion_interanual_pct": 5.04,
+    "variacion_interanual_abs": 5.7673
   },
   "historial": [
     {
@@ -971,6 +971,11 @@
       "fecha": "1953-05-31",
       "valor": 119.8301,
       "fecha_incorporado": "2026-11-05 19:24:49 UTC"
+    },
+    {
+      "fecha": "1953-06-30",
+      "valor": 120.1898,
+      "fecha_incorporado": "2026-12-04 20:14:15 UTC"
     }
   ]
 }
