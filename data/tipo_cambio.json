@@ -7,12 +7,12 @@
   "fuente_organismo": "BCU",
   "fuente_url": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/Cotizaci%C3%B3n%20monedas/Cotizaci%C3%B3n%20monedas.xlsx",
   "nota": "",
-  "ultima_actualizacion": "2026-12-10 02:14:52 UTC",
+  "ultima_actualizacion": "2026-12-11 05:10:53 UTC",
   "certificado_verificado": true,
   "estado_actual": {
     "estado": "Normal",
-    "z_score": 0.89,
-    "variacion_periodo_pct": 0.71,
+    "z_score": -0.18,
+    "variacion_periodo_pct": -0.12,
     "variacion_interanual_pct": 1.55,
     "variacion_interanual_abs": 0.65
   },
@@ -30771,6 +30771,11 @@
       "fecha": "2026-12-09",
       "valor": 42.6,
       "fecha_incorporado": "2026-12-10 02:14:52 UTC"
+    },
+    {
+      "fecha": "2026-12-10",
+      "valor": 42.55,
+      "fecha_incorporado": "2026-12-11 05:10:53 UTC"
     }
   ]
 }
