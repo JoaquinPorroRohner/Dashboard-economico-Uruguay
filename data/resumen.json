@@ -1,24 +1,24 @@
 {
-  "fecha": "2026-12-12 04:59:46 UTC",
+  "fecha": "2026-12-13 03:49:01 UTC",
   "andan": [
     "inflacion_ipc",
     "ui",
     "tipo_cambio",
-    "tipo_cambio_real",
     "actividad",
     "empleo",
     "desempleo",
-    "pib",
-    "imae",
-    "consumo_privado",
     "resultado_fiscal"
   ],
   "fallan": {
+    "tipo_cambio_real": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
     "salario_real": "ValueError: No hay fechas en común entre la serie y el índice de precios",
+    "pib": "ConnectTimeout: timed out",
+    "imae": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=55825): Read timed out. (read timeout=120)",
+    "consumo_privado": "ConnectTimeout: timed out",
     "tasa_politica_monetaria": "NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"[name=\"ctl00$ContentPlaceHolder1$dateDesde$dateInput\"]\"}\n  (Session info: chrome=158.0.8127.88); For docume",
     "expectativas_inflacion": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
-    "deuda_publica": "KeyError: '9. Deuda Bruta del Sector Público no monetario por plazo y  moneda.'",
-    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=58087): Read timed out. (read timeout=120)"
+    "deuda_publica": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'xls' where it is not associated with a value",
+    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=46545): Read timed out. (read timeout=120)"
   },
   "sin_verificar": []
 }
