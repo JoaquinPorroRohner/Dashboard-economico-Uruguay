@@ -7,14 +7,14 @@
   "fuente_organismo": "BCU",
   "fuente_url": "https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Cuentas%20Nacionales/1.%20Gasto_K.xlsx",
   "nota": "",
-  "ultima_actualizacion": "2026-12-15 09:23:03 UTC",
+  "ultima_actualizacion": "2026-12-16 20:43:10 UTC",
   "certificado_verificado": true,
   "estado_actual": {
     "estado": "Normal",
-    "z_score": 0.35,
-    "variacion_periodo_pct": 2.48,
-    "variacion_interanual_pct": 6.68,
-    "variacion_interanual_abs": 30713.3864
+    "z_score": -0.63,
+    "variacion_periodo_pct": -3.06,
+    "variacion_interanual_pct": 6.69,
+    "variacion_interanual_abs": 29819.6702
   },
   "historial": [
     {
@@ -226,6 +226,11 @@
       "fecha": "2026-06-30",
       "valor": 490183.4534,
       "fecha_incorporado": "2026-09-16 12:10:33 UTC"
+    },
+    {
+      "fecha": "2026-09-30",
+      "valor": 475282.8502,
+      "fecha_incorporado": "2026-12-16 20:43:10 UTC"
     }
   ]
 }
