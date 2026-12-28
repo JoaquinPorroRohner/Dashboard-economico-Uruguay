@@ -7,14 +7,14 @@
   "fuente_organismo": "BCU",
   "fuente_url": "https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Indice_Cambio_Real/TCRE.xls",
   "nota": "",
-  "ultima_actualizacion": "2026-12-27 17:44:05 UTC",
+  "ultima_actualizacion": "2026-12-28 21:55:49 UTC",
   "certificado_verificado": true,
   "estado_actual": {
     "estado": "Normal",
-    "z_score": -0.19,
-    "variacion_periodo_pct": -0.6,
-    "variacion_interanual_pct": 6.26,
-    "variacion_interanual_abs": 5.4449
+    "z_score": -0.86,
+    "variacion_periodo_pct": -2.31,
+    "variacion_interanual_pct": 3.43,
+    "variacion_interanual_abs": 2.996
   },
   "historial": [
     {
@@ -1626,6 +1626,11 @@
       "fecha": "2026-10-31",
       "valor": 92.4393,
       "fecha_incorporado": "2026-11-27 20:36:44 UTC"
+    },
+    {
+      "fecha": "2026-11-30",
+      "valor": 90.3082,
+      "fecha_incorporado": "2026-12-28 21:55:49 UTC"
     }
   ]
 }

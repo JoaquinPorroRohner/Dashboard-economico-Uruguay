@@ -7,14 +7,14 @@
   "fuente_organismo": "BCU",
   "fuente_url": "https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Paginas/Informe-del-Indicador-Mensual-de-Actividad-Economica-(IMAE).aspx",
   "nota": "",
-  "ultima_actualizacion": "2026-12-27 17:44:05 UTC",
+  "ultima_actualizacion": "2026-12-28 21:55:49 UTC",
   "certificado_verificado": true,
   "estado_actual": {
-    "estado": "Normal",
-    "z_score": 0.41,
-    "variacion_periodo_pct": 1.83,
-    "variacion_interanual_pct": 1.19,
-    "variacion_interanual_abs": 1.297
+    "estado": "Atención",
+    "z_score": 1.39,
+    "variacion_periodo_pct": 5.81,
+    "variacion_interanual_pct": 3.24,
+    "variacion_interanual_abs": 3.653
   },
   "historial": [
     {
@@ -661,6 +661,11 @@
       "fecha": "2026-09-30",
       "valor": 110.037,
       "fecha_incorporado": "2026-12-01 00:53:17 UTC"
+    },
+    {
+      "fecha": "2026-10-31",
+      "valor": 116.275,
+      "fecha_incorporado": "2026-12-28 21:55:49 UTC"
     }
   ]
 }
