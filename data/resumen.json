@@ -1,24 +1,26 @@
 {
-  "fecha": "2026-12-29 19:33:11 UTC",
+  "fecha": "2026-12-30 23:27:20 UTC",
   "andan": [
     "inflacion_ipc",
     "ui",
     "tipo_cambio",
+    "tipo_cambio_real",
     "actividad",
     "empleo",
     "desempleo",
+    "imae",
     "resultado_fiscal"
   ],
   "fallan": {
-    "tipo_cambio_real": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
     "salario_real": "ValueError: No hay fechas en común entre la serie y el índice de precios",
-    "pib": "ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)",
-    "imae": "WebDriverException: Message: unknown error: net::ERR_CONNECTION_RESET\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55f2887efeca <unknown>\n#1 0x55f287ff5275 <unknown>\n#2 0x55f287ff0a12 <unknown>\n#3 0x55f287fe50",
-    "consumo_privado": "ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)",
+    "pib": "Fallo tambien sin verificar -> ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
+    "consumo_privado": "Fallo tambien sin verificar -> ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
     "tasa_politica_monetaria": "NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"[name=\"ctl00$ContentPlaceHolder1$dateDesde$dateInput\"]\"}\n  (Session info: chrome=159.0.8154.58); For docume",
     "expectativas_inflacion": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
-    "deuda_publica": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'xls' where it is not associated with a value",
-    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=53737): Read timed out. (read timeout=120)"
+    "deuda_publica": "Fallo tambien sin verificar -> KeyError: '9. Deuda Bruta del Sector Público no monetario por plazo y  moneda.'",
+    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=55105): Read timed out. (read timeout=120)"
   },
-  "sin_verificar": []
+  "sin_verificar": [
+    "tipo_cambio_real"
+  ]
 }
