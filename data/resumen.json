@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-30 23:27:20 UTC",
+  "fecha": "2026-12-31 19:26:47 UTC",
   "andan": [
     "inflacion_ipc",
     "ui",
@@ -15,10 +15,10 @@
     "salario_real": "ValueError: No hay fechas en común entre la serie y el índice de precios",
     "pib": "Fallo tambien sin verificar -> ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
     "consumo_privado": "Fallo tambien sin verificar -> ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
-    "tasa_politica_monetaria": "NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"[name=\"ctl00$ContentPlaceHolder1$dateDesde$dateInput\"]\"}\n  (Session info: chrome=159.0.8154.58); For docume",
+    "tasa_politica_monetaria": "NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"[name=\"ctl00$ContentPlaceHolder1$dateDesde$dateInput\"]\"}\n  (Session info: chrome=159.0.8154.112); For docum",
     "expectativas_inflacion": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
     "deuda_publica": "Fallo tambien sin verificar -> KeyError: '9. Deuda Bruta del Sector Público no monetario por plazo y  moneda.'",
-    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=55105): Read timed out. (read timeout=120)"
+    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=54199): Read timed out. (read timeout=120)"
   },
   "sin_verificar": [
     "tipo_cambio_real"
