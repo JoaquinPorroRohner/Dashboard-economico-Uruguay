@@ -1,26 +1,24 @@
 {
-  "fecha": "2026-12-31 19:26:47 UTC",
+  "fecha": "2027-01-01 19:22:54 UTC",
   "andan": [
     "inflacion_ipc",
     "ui",
     "tipo_cambio",
-    "tipo_cambio_real",
     "actividad",
     "empleo",
     "desempleo",
-    "imae",
     "resultado_fiscal"
   ],
   "fallan": {
+    "tipo_cambio_real": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
     "salario_real": "ValueError: No hay fechas en común entre la serie y el índice de precios",
-    "pib": "Fallo tambien sin verificar -> ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
-    "consumo_privado": "Fallo tambien sin verificar -> ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)",
+    "pib": "ConnectTimeout: timed out",
+    "imae": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=58407): Read timed out. (read timeout=120)",
+    "consumo_privado": "ConnectTimeout: timed out",
     "tasa_politica_monetaria": "NoSuchElementException: Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"[name=\"ctl00$ContentPlaceHolder1$dateDesde$dateInput\"]\"}\n  (Session info: chrome=159.0.8154.112); For docum",
     "expectativas_inflacion": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'raw' where it is not associated with a value",
-    "deuda_publica": "Fallo tambien sin verificar -> KeyError: '9. Deuda Bruta del Sector Público no monetario por plazo y  moneda.'",
-    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=54199): Read timed out. (read timeout=120)"
+    "deuda_publica": "Fallo tambien sin verificar -> UnboundLocalError: cannot access local variable 'xls' where it is not associated with a value",
+    "riesgo_pais": "ReadTimeoutError: HTTPConnectionPool(host='localhost', port=40333): Read timed out. (read timeout=120)"
   },
-  "sin_verificar": [
-    "tipo_cambio_real"
-  ]
+  "sin_verificar": []
 }
